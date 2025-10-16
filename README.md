@@ -60,3 +60,13 @@ pnpm dev
 ```
 
 Your app template should now be running on [localhost:3000](http://localhost:3000).
+
+## Utility scripts
+
+This repository includes small helper scripts to improve the local development
+experience.
+
+- `python scripts/list_routes.py` prints a table of every route discovered in
+  the `app/` directory, making it easier to audit the current navigation
+  structure. Add `--json` to receive the same information in a
+  machine-readable format.
